@@ -12,3 +12,7 @@ header {
 img {
   margin: 16px;
 }
+
+#content > div {
+  display: flex;
+}
