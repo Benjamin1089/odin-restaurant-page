@@ -1,0 +1,23 @@
+/*!***************************!*\
+  !*** css ./src/style.css ***!
+  \***************************/
+header {
+  background-color: red;
+  padding: 16px;
+}
+
+#content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img {
+  margin: 16px;
+}
+
+#content > div {
+  display: flex;
+}
+
+/*# sourceMappingURL=style.css.map*/
